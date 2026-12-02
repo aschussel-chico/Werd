@@ -27,12 +27,12 @@ TEST(WerdTest, guess_exact_match_returns_true) {
 
 TEST(WerdTest, guess_same_length_mismatch_returns_false) {
   Werd game("Secret");
-  ASSERT_FALSE(game.guess("Scared"));
+  ASSERT_FALSE(game.guess("Sacred"));
 }
 
 TEST(WerdTest, guess_same_length_mismatch_increments_guesses) {
   Werd game("Secret");
-  game.guess("Scared");
+  game.guess("Sacred");
   ASSERT_EQ(1u, game.guesses());
 }
 
@@ -57,7 +57,7 @@ TEST(WerdTest, distance_identical_word_is_zero) {
 
 TEST(WerdTest, distance_some_letters_different_counts_each) {
   Werd game("Secret");
-  ASSERT_EQ(2u, game.distance("Scared"));
+  ASSERT_EQ(2u, game.distance("Sacred"));
 }
 
 TEST(WerdTest, distance_different_case_counts_as_different) {
